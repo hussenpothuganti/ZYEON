@@ -1,0 +1,8 @@
+Flask
+flask-cors
+openai
+pymongo
+python-dotenv
+pyttsx3
+SpeechRecognition
+pyaudio
